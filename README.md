@@ -8,6 +8,22 @@ Offline payslip checker for Mauritius, based on the Workers' Rights Act 2019.
 
 `src/lib/pay.ts` holds all the calculations and the saved data shape. `src/lib/rules.ts` holds every number that comes from the law.
 
+<!-- screenshots:start -->
+<table>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/payslips.png" width="240" alt="Every payslip, checked"><br>Every payslip, checked</td>
+    <td align="center" valign="top"><img src="docs/screenshots/payslip.png" width="240" alt="What does not match, and why"><br>What does not match, and why</td>
+    <td align="center" valign="top"><img src="docs/screenshots/overtime.png" width="240" alt="Your own overtime notes"><br>Your own overtime notes</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/leave.png" width="240" alt="Leave earned and taken"><br>Leave earned and taken</td>
+    <td align="center" valign="top"><img src="docs/screenshots/bonus.png" width="240" alt="The year-end bonus to expect"><br>The year-end bonus to expect</td>
+  </tr>
+</table>
+
+<sub>Rendered in a browser. System controls look different on a phone.</sub>
+<!-- screenshots:end -->
+
 ## How open questions were settled
 
 - **Sundays** count as 1.5x. Section 2 defines "week day" as any day other than a public holiday.
